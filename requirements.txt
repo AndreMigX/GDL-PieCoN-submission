@@ -1,0 +1,15 @@
+# Versions we ran with (Python 3.10, CUDA 12.4). torch-sparse has to match the installed
+# torch and CUDA build, so install torch first and then follow the README.
+torch==2.5.1
+torch-geometric==2.8.1
+torch-sparse==0.6.18
+torchmetrics
+hyperopt
+numpy
+scipy
+pandas
+scikit-learn
+networkx
+seaborn
+matplotlib
+pyyaml

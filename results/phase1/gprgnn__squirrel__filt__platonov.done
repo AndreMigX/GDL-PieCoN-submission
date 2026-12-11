@@ -1,0 +1,1 @@
+{"best_hp": {"feat_dropout": 0.8, "hidden_dim": 64, "lr": 0.05, "weight_decay": 0.0001}, "mean_test": 40.796441435813904, "wall_s": 3941}

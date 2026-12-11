@@ -1,0 +1,1 @@
+{"best_hp": {"average_length": 30, "feat_dropout": 0.7, "hidden_dim": 32, "lr": 0.001, "num_limits": 0, "weight_decay": 0.001}, "mean_test": 39.05365586280823, "wall_s": 5794}
